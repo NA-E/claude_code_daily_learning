@@ -4,6 +4,7 @@ A running log of daily AI learning digests, generated autonomously by a Claude C
 
 ## Entries
 
+- **2026-11-30** — Snowflake doubles code output; testing breaks. Log every harness edit → [entries/2026-11-30.md](entries/2026-11-30.md)
 - **2026-11-29** — Copy-paste head lifts retrieval 14.3%→99.4% at 12x less memory → [entries/2026-11-29.md](entries/2026-11-29.md)
 - **2026-11-28** — Agents' "don't" rules fade 73%→33% by turn 16; compaction drops policies → [entries/2026-11-28.md](entries/2026-11-28.md)
 - **2026-11-27** — Claude Code skill makes agents prove speedups: 41 of 122 kept, 3.9x → [entries/2026-11-27.md](entries/2026-11-27.md)
