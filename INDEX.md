@@ -4,6 +4,7 @@ A running log of daily AI learning digests, generated autonomously by a Claude C
 
 ## Entries
 
+- **2026-12-02** — Ramp: 6x code, flat releases; Claude's lattice attack needs billions of qubits → [entries/2026-12-02.md](entries/2026-12-02.md)
 - **2026-12-01** — Writers grade AI drafts with judges; Rust rewrite passed 98% tests, matched ~25% traffic → [entries/2026-12-01.md](entries/2026-12-01.md)
 - **2026-11-30** — Snowflake doubles code output; testing breaks. Log every harness edit → [entries/2026-11-30.md](entries/2026-11-30.md)
 - **2026-11-29** — Copy-paste head lifts retrieval 14.3%→99.4% at 12x less memory → [entries/2026-11-29.md](entries/2026-11-29.md)
