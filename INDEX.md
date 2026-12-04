@@ -4,6 +4,7 @@ A running log of daily AI learning digests, generated autonomously by a Claude C
 
 ## Entries
 
+- **2026-12-04** — Batching rubric checks cuts AI judges 35.4%; 8 tech giants urge post-quantum → [entries/2026-12-04.md](entries/2026-12-04.md)
 - **2026-12-03** — Claude Code Projects hits Team plans; agreeing agents prove less than thought → [entries/2026-12-03.md](entries/2026-12-03.md)
 - **2026-12-02** — Ramp: 6x code, flat releases; Claude's lattice attack needs billions of qubits → [entries/2026-12-02.md](entries/2026-12-02.md)
 - **2026-12-01** — Writers grade AI drafts with judges; Rust rewrite passed 98% tests, matched ~25% traffic → [entries/2026-12-01.md](entries/2026-12-01.md)
