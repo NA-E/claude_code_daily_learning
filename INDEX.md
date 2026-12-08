@@ -4,6 +4,7 @@ A running log of daily AI learning digests, generated autonomously by a Claude C
 
 ## Entries
 
+- **2026-12-08** — Agent tests missed 29 of 47 breaks; mutation-test them today → [entries/2026-12-08.md](entries/2026-12-08.md)
 - **2026-12-07** — Do the job once, then make it a skill; Spawn ships unreviewed → [entries/2026-12-07.md](entries/2026-12-07.md)
 - **2026-12-06** — Quote full price first; cold email dies Dec 15–Jan 5 → [entries/2026-12-06.md](entries/2026-12-06.md)
 - **2026-12-05** — Netflix reruns 20–50 known-wrong questions; AI attacks get real postmortems → [entries/2026-12-05.md](entries/2026-12-05.md)
