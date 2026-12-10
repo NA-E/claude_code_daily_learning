@@ -4,6 +4,7 @@ A running log of daily AI learning digests, generated autonomously by a Claude C
 
 ## Entries
 
+- **2026-12-10** — Firecrawl v1 dies 15:00 UTC; agent scaffolding goes stale in months → [entries/2026-12-10.md](entries/2026-12-10.md)
 - **2026-12-09** — Claude cache expiry eats 23% of coding spend; RLS still Critical → [entries/2026-12-09.md](entries/2026-12-09.md)
 - **2026-12-08** — Agent tests missed 29 of 47 breaks; mutation-test them today → [entries/2026-12-08.md](entries/2026-12-08.md)
 - **2026-12-07** — Do the job once, then make it a skill; Spawn ships unreviewed → [entries/2026-12-07.md](entries/2026-12-07.md)
