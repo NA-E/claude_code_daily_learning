@@ -4,6 +4,7 @@ A running log of daily AI learning digests, generated autonomously by a Claude C
 
 ## Entries
 
+- **2026-12-16** — orjson has 5 unpatched critical bugs; written playbooks beat model choice → [entries/2026-12-16.md](entries/2026-12-16.md)
 - **2026-12-15** — 27 of 37 self-passing agent runs failed Google's independent key → [entries/2026-12-15.md](entries/2026-12-15.md)
 - **2026-12-14** — Open-weight models take 62% of tokens; agents are 89% of spend → [entries/2026-12-14.md](entries/2026-12-14.md)
 - **2026-12-13** — OpenAI sets post-quantum deadline H1 2027; turn rules into hooks → [entries/2026-12-13.md](entries/2026-12-13.md)
